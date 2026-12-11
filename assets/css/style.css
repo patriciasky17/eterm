@@ -113,6 +113,8 @@ body {
 #faq>.accordion-body>.accordion>.container {
     position: relative;
     padding: 10px;
+    width: 100%;
+    max-width: 100%;
 }
 
 #faq>.accordion-body>.accordion>.container>.label {
